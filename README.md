@@ -87,25 +87,6 @@ Binaries ship **unsigned** in v0.x and v1.x. Both Gatekeeper (macOS) and SmartSc
 
 Managed Windows devices (Smart App Control, WDAC, MDM, S-mode) may block execution entirely with no user-side override. Signing is planned for v2.
 
-## Migrating from v0.1.0 (Homebrew or winget)
-
-Homebrew Cask (`if414013/tap`) and winget (`Tvps.AGWClient`) installations from v0.1.0 are **deprecated as of v0.2.0**. To migrate:
-
-```bash
-# macOS — uninstall the cask, then re-install via the one-liner
-brew uninstall --cask agw-client
-brew untap if414013/tap
-curl -fsSL https://github.com/if414013/agent-gateway-releases/releases/latest/download/install.sh | bash
-```
-
-```powershell
-# Windows — uninstall via winget, then re-install via the PowerShell one-liner
-winget uninstall Tvps.AGWClient
-irm https://github.com/if414013/agent-gateway-releases/releases/latest/download/install.ps1 | iex
-```
-
-The deprecated channels will not receive further updates.
-
 ## Publisher
 
 `tvps.tech` — Issues: [report here](https://github.com/if414013/agent-gateway-releases/issues)
